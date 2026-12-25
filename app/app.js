@@ -3533,15 +3533,15 @@
   // Listen › To him or to her?: a phrase with listener forms ({>…|…}) plays; was it said to a man or
   // to a woman? The voice is either one, since the voice is the speaker, not the listener. Only phrases
   // whose two forms sound different (their pronunciation guides differ): German fatigué and fatiguée are
-  // spelled apart but said the same, so they can't be told apart by ear.
-  const GENDER_POOL = ALL.filter(it => /\{>/.test(it.th) && LANG.fillForms(it.rom || '', false, false) !== LANG.fillForms(it.rom || '', false, true));
+  // spelled apart but said the same, so they can't be told apart by ear. The new sentences count too.
+  const GENDER_POOL = [...ALL, ...(window.SENTENCES || []).flatMap(set => set.items.map(([th, rom, en]) => ({ id: 's:' + th, th, rom, en })))].filter(it => /\{>/.test(it.th) && LANG.fillForms(it.rom || '', false, false) !== LANG.fillForms(it.rom || '', false, true));
   const plainEn = it => it.en.replace(/ \(to a (man|woman)\)$/, '');
   function startEarGender() {
     return runDrill('To him or to her?', async () => {
       const trials = [];
       let prev = null;
       for (let k = 0; k < 15; k++) {
-        const it = weighted(GENDER_POOL.filter(x => x !== prev), x => need('eg:' + x.id));
+        const it = weighted(GENDER_POOL.length > 1 ? GENDER_POOL.filter(x => x !== prev) : GENDER_POOL, x => need('eg:' + x.id));
         prev = it;
         trials.push({ it, lf: Math.random() < 0.5 });
       }
