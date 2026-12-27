@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 900 recorded so far.
+For a woman: these are the forms a woman says. 0 of 932 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1090,3 +1090,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bdf50df2c1` | पर्छ | parchha | example for र्: falls; must |  |
 | `c965018280` | र्‍य | rya | name of र्‍य (letter) |  |
 | `368ea9c3a6` | पर्‍यो | paryo | example for र्‍य: fell; it rained |  |
+
+## Short texts
+
+| File name | Nepali | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e668776fc1` | खुला छ | khulaa chha | Signs in town: Open |  |
+| `df7e7cf7eb` | आज बन्द छ | aaja banda chha | Signs in town: Closed today |  |
+| `87a504ac06` | बाहिर जाने बाटो | baahir jaane baaTo | Signs in town: Exit |  |
+| `ea42ec3223` | शौचालय | shauchaalaya | Signs in town: Toilet |  |
+| `ca0530a1a1` | औषधि पसल | aushadhi pasal | Signs in town: Pharmacy |  |
+| `8233219c97` | नमस्ते! मेरो नाम सीता हो। | namaste! mero naam sitaa ho. | Sita introduces herself: Hello! My name is Sita. |  |
+| `5c748190f2` | म काठमाडौँमा बस्छु। | ma kaaThmaaDauⁿmaa baschhu. | Sita introduces herself: I live in Kathmandu. |  |
+| `1179b57f84` | म तीस वर्षको भएँ, म शिक्षक हुँ। | ma tis barshako bhaeⁿ, ma shikshak huⁿ. | Sita introduces herself: I'm thirty, and I'm a teacher. |  |
+| `97671fde49` | मेरो बिहे भयो, दुई जना छोराछोरी छन्। | mero bihe bhayo, dui janaa chhoraachhori chhan. | Sita introduces herself: I'm married and I have two children. |  |
+| `77f0621023` | बजार जाऊ न। | bajaar jaau na. | A shopping list: Please go to the market. |  |
+| `fc7249c9fe` | हामीलाई रोटी, दूध र अण्डा चाहियो। | haamilaai roTi, dudh ra anDaa chaahiyo. | A shopping list: We need bread, milk and eggs. |  |
+| `374cfd6034` | अनि एक किलो गोलभेँडा। | ani ek kilo golbheⁿDaa. | A shopping list: And a kilo of tomatoes. |  |
+| `24d5c6ced2` | माछा नकिन, धेरै महँगो छ। | maachhaa nakin, dherai mahaⁿgo chha. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `770ffa0866` | धन्यवाद! बेलुका भेटौँला। | dhanyawaad! belukaa bheTauⁿlaa. | A shopping list: Thank you! See you this evening. |  |
+| `457b7ca91a` | नमस्ते! म अहिले पोखरामा छु। | namaste! ma ahile pokharaamaa chhu. | A message from Pokhara: Hi! I'm in Pokhara now. |  |
+| `fff8597bfc` | म यहाँ पहिलो चोटि आएको, कस्तो राम्रो! | ma yahaaⁿ pahilo choTi aaeko, kasto raamro! | A message from Pokhara: This is my first time here, and it's very beautiful. |  |
+| `d5564fd39e` | म हिजो सङ्ग्रहालय गएँ। | ma hijo sangrahaalay gaeⁿ. | A message from Pokhara: Yesterday I went to the museum. |  |
+| `0600c811e2` | खाना धेरै मिठो छ, अनि सस्तो छ। | khaanaa dherai miTho chha, ani sasto chha. | A message from Pokhara: The food is very good, and it's cheap. |  |
+| `bf9a103792` | भोलि पानी पर्छ, त्यसैले म होटलमा बस्छु। | bholi paani parchha, tyasaile ma hoTalmaa baschhu. | A message from Pokhara: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `35b74ef747` | तिम्रो याद आयो! | timro yaad aayo! | A message from Pokhara: I miss you! |  |
+| `496b1ef0f7` | नमस्ते, नानी! आज कस्तो छ? | namaste, naani! aaja kasto chha? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `323d8d605d` | आमाले भन्नुभयो, तिमीलाई ज्वरो आयो। | aamaale bhannubhayo, timilaai jwaro aayo. | A message from Grandma: Your mum says you have a fever. |  |
+| `a9a4380d4e` | चिया खाऊ अनि धेरै सुत। | chiyaa khaau ani dherai sut. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `c14ab3216f` | भोलि काममा नजाऊ। | bholi kaammaa najaau. | A message from Grandma: Don't go to work tomorrow. |  |
+| `cebc83c354` | म तिम्रो लागि प्रार्थना गर्छु। | ma timro laagi praarthanaa garchhu. | A message from Grandma: I'm praying for you. |  |
+| `ccd0da3c95` | चाँडै निको होऊ! भगवानले तिमीलाई आशिष दिऊन्! | chaaⁿDai niko hou! bhagwaanle timilaai aashish diun! | A message from Grandma: Get well soon. God bless you! |  |
+| `270e2955d2` | एक दिन मीना बजार गई। | ek din minaa bajaar gai. | The lost wallet: One day Mina went to the market. |  |
+| `4474d264da` | अचानक उसले भनी: "मेरो पर्स कहाँ छ?" | achaanak usle bhani: "mero pars kahaaⁿ chha?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `1b60924157` | उसलाई धेरै चिन्ता लाग्यो। | uslaai dherai chintaa laagyo. | The lost wallet: She was very worried. |  |
+| `411f7e7d2a` | एक जना मान्छेले भन्यो: "यो पर्स तपाईंको हो?" | ek janaa maanchhele bhanyo: "yo pars tapaaiⁿko ho?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `8f291b0b93` | "हो! धन्यवाद!" मीनाले भनी। | "ho! dhanyawaad!" minaale bhani. | The lost wallet: “Yes! Thank you!” said Mina. |  |
+| `1bc74ce5f5` | अन्त्यमा ऊ खुसी भई। "भगवानको कृपा!" | antyamaa u khusi bhai. "bhagwaanko kripaa!" | The lost wallet: In the end she was happy. “Thank God!” |  |

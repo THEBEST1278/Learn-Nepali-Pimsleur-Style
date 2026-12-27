@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 900 recorded so far.
+For a man: these are the forms a man says. 0 of 916 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1090,3 +1090,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bdf50df2c1` | पर्छ | parchha | example for र्: falls; must |  |
 | `c965018280` | र्‍य | rya | name of र्‍य (letter) |  |
 | `368ea9c3a6` | पर्‍यो | paryo | example for र्‍य: fell; it rained |  |
+
+## Short texts
+
+| File name | Nepali | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e668776fc1` | खुला छ | khulaa chha | Signs in town: Open |  |
+| `df7e7cf7eb` | आज बन्द छ | aaja banda chha | Signs in town: Closed today |  |
+| `87a504ac06` | बाहिर जाने बाटो | baahir jaane baaTo | Signs in town: Exit |  |
+| `ea42ec3223` | शौचालय | shauchaalaya | Signs in town: Toilet |  |
+| `ca0530a1a1` | औषधि पसल | aushadhi pasal | Signs in town: Pharmacy |  |
+| `50a55aeb90` | नमस्ते! माफ गर, ढिलो भयो। | namaste! maaph gara, Dhilo bhayo. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `ce0e9c66ea` | धेरै पानी पर्दै छ। | dherai paani pardai chha. | A friend who's late: It's raining a lot. |  |
+| `39f640884e` | म बसमा छु। | ma basmaa chhu. | A friend who's late: I'm on the bus. |  |
+| `fc97f60d7f` | म दस मिनेटमा क्याफेमा आउँछु। | ma das mineTmaa kyaaphemaa aauⁿchhu. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `292a41b972` | धेरै भोक लाग्यो! फेरि भेटौँला! | dherai bhok laagyo! pheri bheTauⁿlaa! | A friend who's late: I'm very hungry! See you soon! |  |
+| `270e2955d2` | एक दिन मीना बजार गई। | ek din minaa bajaar gai. | The lost wallet: One day Mina went to the market. |  |
+| `4474d264da` | अचानक उसले भनी: "मेरो पर्स कहाँ छ?" | achaanak usle bhani: "mero pars kahaaⁿ chha?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `1b60924157` | उसलाई धेरै चिन्ता लाग्यो। | uslaai dherai chintaa laagyo. | The lost wallet: She was very worried. |  |
+| `411f7e7d2a` | एक जना मान्छेले भन्यो: "यो पर्स तपाईंको हो?" | ek janaa maanchhele bhanyo: "yo pars tapaaiⁿko ho?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `8f291b0b93` | "हो! धन्यवाद!" मीनाले भनी। | "ho! dhanyawaad!" minaale bhani. | The lost wallet: “Yes! Thank you!” said Mina. |  |
+| `1bc74ce5f5` | अन्त्यमा ऊ खुसी भई। "भगवानको कृपा!" | antyamaa u khusi bhai. "bhagwaanko kripaa!" | The lost wallet: In the end she was happy. “Thank God!” |  |

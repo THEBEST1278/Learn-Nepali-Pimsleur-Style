@@ -739,3 +739,28 @@ return {
   "होस्": L("may it be", ["get"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "क्याफेमा": { en: "at the café", match: ["at the café"] },
+  "जाऊ": { en: "go!", match: ["go"] },
+  "हामीलाई": { en: "to us (we need)", match: [] },
+  "नकिन": { en: "don't buy", match: ["don't buy"] },
+  "सङ्ग्रहालय": { en: "a museum", match: ["museum"] },
+  "नानी": { en: "little one, dear", match: ["dear"] },
+  "आमाले": { en: "mum (doing something)", match: ["mum"] },
+  "भन्नुभयो": { en: "said (with respect)", match: [] },
+  "खाऊ": { en: "eat!, drink!", match: ["drink"] },
+  "सुत": { en: "sleep!", match: ["sleep"] },
+  "काममा": { en: "to work, at work", match: ["work"] },
+  "नजाऊ": { en: "don't go", match: ["don't go"] },
+  "होऊ": { en: "be, become!", match: [] },
+  "गई": { en: "(she) went", match: ["went"] },
+  "उसले": { en: "he, she (did something)", match: ["she"] },
+  "भनी": { en: "(she) said", match: ["said"] },
+  "उसलाई": { en: "to him, to her", match: [] },
+  "मान्छेले": { en: "a man, a person (did something)", match: ["a man"] },
+  "भन्यो": { en: "(he) said", match: ["said"] },
+  "मीनाले": { en: "Mina (did something)", match: ["mina"] },
+  "भई": { en: "(she) became, was", match: ["was"] },
+});
